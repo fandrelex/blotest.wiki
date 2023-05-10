@@ -1,1 +1,1 @@
-Welcome to the blotest wiki!
+# Welcome to the blotest wiki!
